@@ -225,6 +225,9 @@ type ProductVariables struct {
 
 	DeviceName                            *string  `json:",omitempty" generic:"generic"`
 	DeviceProduct                         *string  `json:",omitempty" generic:"generic"`
+	// MockDeviceName and MockDeviceProduct override the reported device/product
+	// identity; populated from MOCK_TARGET_DEVICE/MOCK_TARGET_PRODUCT by
+	// build/make (core/soong_config.mk).
 	MockDeviceName                        *string  `json:",omitempty"`
 	MockDeviceProduct                     *string  `json:",omitempty"`
 	DeviceArch                            *string  `json:",omitempty"`
